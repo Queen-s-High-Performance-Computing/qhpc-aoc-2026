@@ -26,7 +26,7 @@ def update(board):
         previous_score = score
 
     updated = datetime.now(ZoneInfo("America/Toronto")).strftime("%b %d, %Y at %H:%M %Z")
-    rows.extend(["", f"<sub><em>Last updated {updated}</em></sub>"])
+    rows.extend(["", f"<sub><em>Last updated {updated}. Scheduled to refresh every 30 minutes during December.</em></sub>"])
 
     readme = Path("README.md")
     before, section = readme.read_text().split(START)
