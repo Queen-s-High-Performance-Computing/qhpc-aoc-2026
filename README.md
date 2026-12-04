@@ -18,10 +18,10 @@ Share your Advent of Code solutions in any programming language! Please follow t
 | 2 | SaadAlam10 | 6 | 26 |
 | 3 | LucasYaskowich | 5 | 23 |
 | 4 | Anonymous &#35;5834022 | 3 | 17 |
-| 5 | Anthony Botticchio | 4 | 9 |
+| 5 | Anthony Botticchio | 6 | 16 |
 | 6 | ian | 0 | 0 |
 
-<sub><em>Last updated Dec 03, 2026 at 21:25 EST</em></sub>
+<sub><em>Last updated Dec 04, 2026 at 00:09 EST</em></sub>
 
 <!-- leaderboard:end -->
 
