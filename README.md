@@ -21,7 +21,7 @@ Share your Advent of Code solutions in any programming language! Please follow t
 | 5 | Anthony Botticchio | 6 | 16 |
 | 6 | ian | 0 | 0 |
 
-<sub><em>Last updated Dec 04, 2026 at 13:32 EST. Scheduled to refresh every 30 minutes during December.</em></sub>
+<sub><em>Last updated Dec 04, 2026 at 16:59 EST. Scheduled to refresh every 30 minutes during December.</em></sub>
 
 <!-- leaderboard:end -->
 
