@@ -14,14 +14,14 @@ Share your Advent of Code solutions in any programming language! Please follow t
 
 | Rank | Member | Stars | Local score |
 | ---: | --- | ---: | ---: |
-| 1 | aclsp | 6 | 29 |
-| 2 | SaadAlam10 | 6 | 26 |
-| 3 | LucasYaskowich | 5 | 23 |
+| 1 | LucasYaskowich | 8 | 38 |
+| 2 | aclsp | 6 | 29 |
+| 3 | SaadAlam10 | 6 | 26 |
 | 4 | Anonymous &#35;5834022 | 3 | 17 |
 | 5 | Anthony Botticchio | 6 | 16 |
 | 6 | ian | 0 | 0 |
 
-<sub><em>Last updated Dec 04, 2026 at 09:05 EST. Scheduled to refresh every 30 minutes during December.</em></sub>
+<sub><em>Last updated Dec 04, 2026 at 13:32 EST. Scheduled to refresh every 30 minutes during December.</em></sub>
 
 <!-- leaderboard:end -->
 
