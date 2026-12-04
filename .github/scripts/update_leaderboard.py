@@ -1,6 +1,8 @@
 import json
 import sys
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 START = "<!-- leaderboard:start -->"
 END = "<!-- leaderboard:end -->"
@@ -22,6 +24,9 @@ def update(board):
             rank = position
         rows.append(f'| {rank} | {display_name(player)} | {player["stars"]} | {score} |')
         previous_score = score
+
+    updated = datetime.now(ZoneInfo("America/Toronto")).strftime("%b %d, %Y at %H:%M %Z")
+    rows.extend(["", f"<sub><em>Last updated {updated}</em></sub>"])
 
     readme = Path("README.md")
     before, section = readme.read_text().split(START)

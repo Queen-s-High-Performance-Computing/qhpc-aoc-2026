@@ -21,6 +21,8 @@ Share your Advent of Code solutions in any programming language! Please follow t
 | 5 | Anthony Botticchio | 4 | 9 |
 | 6 | ian | 0 | 0 |
 
+<sub><em>Last updated Dec 03, 2026 at 21:25 EST</em></sub>
+
 <!-- leaderboard:end -->
 
 [View the standings on Advent of Code](https://adventofcode.com/2026/leaderboard/private/view/5848670?view_key=18fb230d)
