@@ -16,12 +16,12 @@ Share your Advent of Code solutions in any programming language! Please follow t
 | ---: | --- | ---: | ---: |
 | 1 | LucasYaskowich | 8 | 38 |
 | 2 | aclsp | 6 | 29 |
+| 3 | Anthony Botticchio | 8 | 26 |
 | 3 | SaadAlam10 | 6 | 26 |
-| 4 | Anonymous &#35;5834022 | 3 | 17 |
-| 5 | Anthony Botticchio | 6 | 16 |
+| 5 | Anonymous &#35;5834022 | 3 | 17 |
 | 6 | ian | 0 | 0 |
 
-<sub><em>Last updated Dec 04, 2026 at 16:59 EST. Scheduled to refresh every 30 minutes during December.</em></sub>
+<sub><em>Last updated Dec 04, 2026 at 22:18 EST. Scheduled to refresh every 30 minutes during December.</em></sub>
 
 <!-- leaderboard:end -->
 
