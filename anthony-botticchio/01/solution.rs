@@ -12,11 +12,8 @@ fn main() {
         .collect::<Vec<u32>>();
 
     for line in lines1 {
-        match map1.insert(line, 1) {
-            Some(x) => {
-                let _ = map1.insert(line, x + 1);
-            }
-            None => {}
+        if let Some(x) = map1.insert(line, 1) {
+            map1.insert(line, x + 1);
         }
     }
 
@@ -59,11 +56,8 @@ fn main() {
         .collect::<Vec<u32>>();
 
     for line in lines2 {
-        match map2.insert(line, 1) {
-            Some(x) => {
-                let _ = map2.insert(line, x + 1);
-            }
-            None => {}
+        if let Some(x) = map2.insert(line, 1) {
+            map2.insert(line, x + 1);
         }
     }
 

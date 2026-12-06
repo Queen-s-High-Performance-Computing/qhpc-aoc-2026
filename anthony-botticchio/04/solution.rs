@@ -20,9 +20,9 @@ fn fits_period(barcode: &str, period: usize) -> bool {
 }
 
 fn min_instructions(barcode: &str) -> usize {
-    return (1..=barcode.len())
+    (1..=barcode.len())
         .find(|&p| fits_period(barcode, p))
-        .unwrap();
+        .unwrap()
 }
 
 fn main() {

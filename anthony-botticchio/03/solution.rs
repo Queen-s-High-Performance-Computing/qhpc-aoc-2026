@@ -2,7 +2,7 @@ use std::{collections::HashSet, time::Instant};
 
 const TREE: char = '#';
 
-fn evaluate_squares(grid: &Vec<Vec<char>>, trees: &[(usize, usize)]) -> usize {
+fn evaluate_squares(grid: &[Vec<char>], trees: &[(usize, usize)]) -> usize {
     let mut count = 0;
 
     // Crude exhaustive search of squares from candidates
@@ -25,7 +25,7 @@ fn evaluate_squares(grid: &Vec<Vec<char>>, trees: &[(usize, usize)]) -> usize {
         }
     }
 
-    return count;
+    count
 }
 
 fn evaluate_rotated_squares(grid: &[Vec<char>], trees: &[(usize, usize)]) -> usize {
@@ -53,7 +53,7 @@ fn evaluate_rotated_squares(grid: &[Vec<char>], trees: &[(usize, usize)]) -> usi
         }
     }
 
-    return squares.len();
+    squares.len()
 }
 
 // This solution can only work if 'fn polar()' is completely invertable. As we have to other way to verify
@@ -65,7 +65,7 @@ fn polar(origin: (usize, usize), dest: (usize, usize)) -> (f32, f32) {
     let radius = dx.hypot(dy);
     let theta = dy.atan2(dx);
 
-    return (radius, theta);
+    (radius, theta)
 }
 
 fn is_square_from_polar(
@@ -100,7 +100,7 @@ fn is_square_from_polar(
         candidates.push(candidate);
     }
 
-    return candidates;
+    candidates
 }
 
 fn main() {
@@ -111,9 +111,9 @@ fn main() {
         .map(|s| s.chars().collect::<Vec<char>>())
         .collect::<Vec<_>>();
 
-    for row in 0..grid.len() {
-        for col in 0..grid[row].len() {
-            if grid[row][col] == TREE {
+    for (row, character_cols) in grid.iter().enumerate() {
+        for (col, character) in character_cols.iter().enumerate() {
+            if *character == TREE {
                 trees.push((row, col));
             }
         }
@@ -134,6 +134,4 @@ fn main() {
     let elapsed = start.elapsed();
 
     println!("Part 2: {count} in {elapsed:?} ms");
-
-    return;
 }

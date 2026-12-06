@@ -1,6 +1,6 @@
 use std::collections::HashMap;
 
-fn color_offset(prog: &String, from: char, to: char) -> usize {
+fn color_offset(prog: &str, from: char, to: char) -> usize {
     const MISSING_COLOR: &str = "color missing from program";
 
     let prog_count = prog.chars().count();
@@ -11,7 +11,7 @@ fn color_offset(prog: &String, from: char, to: char) -> usize {
         return prog_count - from_offset + to_offset;
     }
 
-    return to_offset - from_offset;
+    to_offset - from_offset
 }
 
 fn main() {
@@ -38,11 +38,8 @@ fn main() {
     let mut bucket: HashMap<char, u32> = HashMap::new();
 
     for c in content.trim().chars() {
-        match bucket.insert(c, 1) {
-            Some(x) => {
-                bucket.insert(c, x + 1);
-            }
-            None => {}
+        if let Some(x) = bucket.insert(c, 1) {
+            bucket.insert(c, x + 1);
         }
     }
 
