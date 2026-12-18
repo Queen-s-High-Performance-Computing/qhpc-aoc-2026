@@ -21,7 +21,7 @@ Share your Advent of Code solutions in any programming language! Please follow t
 | 5 | Anonymous &#35;5834022 | 3 | 17 |
 | 6 | ian | 2 | 2 |
 
-<sub><em>Last updated Dec 17, 2026 at 19:27 EST. Scheduled to refresh every 30 minutes during December.</em></sub>
+<sub><em>Last updated Dec 18, 2026 at 00:51 EST. Scheduled to refresh every 30 minutes during December.</em></sub>
 
 <!-- leaderboard:end -->
 
